@@ -1,65 +1,26 @@
-# Student Management REST API
+# 🎓 Student Management API
 
-## Project Overview
+## 🚀 Project Overview
 
-Student Management REST API is a Python-based backend application developed using FastAPI and SQLite. It provides secure and structured APIs for managing student records.
+A Python-based backend API project designed to manage student-related information through structured data models and database integration.
 
-## Features
+## 🛠️ Project Structure
 
-- REST API development using FastAPI
-- SQLite database integration
-- CRUD operations
-- JWT-based authentication
-- Pydantic schema validation
-- API endpoint testing using Swagger UI
-- Structured API endpoints
-- Error handling
+- `main.py` – Main application entry point
+- `database.py` – Database configuration and operations
+- `models.py` – Data models
+- `schemas.py` – Data validation schemas
+- `requirements.txt` – Project dependencies
 
-## Technologies Used
+## 🎯 Objectives
 
-- Python
-- FastAPI
-- SQLite
-- Pydantic
-- JWT Authentication
-- Uvicorn
+- Understand backend API development
+- Organize application logic using modular files
+- Work with database models
+- Implement structured data validation
 
-## API Endpoints
+## 👩‍💻 Developer
 
-| Method | Endpoint | Description |
-|---|---|---|
-| POST | /login | User authentication |
-| POST | /students | Create student |
-| GET | /students | Get all students |
-| GET | /students/{id} | Get student by ID |
-| PUT | /students/{id} | Update student |
-| DELETE | /students/{id} | Delete student |
+Sakshi Kumari
 
-## Authentication
-
-The API uses Bearer Token authentication.
-
-Demo login credentials:
-
-Username: admin
-
-Password: admin123
-
-## Database
-
-SQLite is used for storing student information.
-
-Student fields:
-
-- ID
-- Name
-- Email
-- Course
-- Age
-
-## How to Run
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
+[GitHub Profile](https://github.com/Sakshi2909-web)
